@@ -1,0 +1,31 @@
+Client Call Transcript Summary — Q1 2025
+
+Call #1: TechGlobal Inc. (Enterprise)
+Date: January 15, 2025
+Participants: Sarah (Account Exec), Mark (VP Engineering at TechGlobal)
+Summary: Mark expressed interest in upgrading from the standard Analytics Platform to Pro tier. Key pain point: real-time data processing latency exceeds 500ms; they need sub-100ms for their trading floor dashboards. Discussed custom SLA and dedicated support tier. Mark requested a proof-of-concept by February 1st. Deal size estimate: $280K ARR.
+Outcome: POC scheduled, engineering resources allocated.
+
+Call #2: RetailMax (Mid-Market)
+Date: February 8, 2025
+Participants: James (Account Exec), Lisa (CTO at RetailMax)
+Summary: RetailMax has been on the Data Pipeline Suite for 8 months. Lisa reported 99.7% uptime satisfaction but needs additional connectors for Shopify and Magento. Also interested in the Visualization Dashboard for board reporting. Concerns about implementation timeline before their Q2 board meeting.
+Outcome: Expansion opportunity — $65K additional ARR. Implementation team confirmed 3-week turnaround.
+
+Call #3: FinServ Partners (Enterprise)
+Date: February 22, 2025
+Participants: Sarah (Account Exec), David (CISO at FinServ)
+Summary: Security review of the API Gateway product. David requires SOC 2 Type II compliance documentation and penetration test results. Discussed data residency requirements — they need EU data center option. David mentioned competitor (DataCore) is offering similar functionality at 15% lower price point.
+Outcome: Compliance docs sent, pricing review requested internally. Risk: competitive pressure.
+
+Call #4: GreenEnergy Co. (SMB)
+Date: March 5, 2025
+Participants: Mike (SDR), Tom (Operations Manager at GreenEnergy)
+Summary: Cancellation risk — Tom stated budget cuts are forcing them to consolidate vendors. Currently paying $18K/year for Analytics Platform standard. Requested a 30% discount or will switch to open-source alternative by April. Tom acknowledged product quality but cannot justify cost.
+Outcome: Escalated to retention team. Offered annual commitment discount of 20%.
+
+Call #5: MedTech Solutions (Enterprise)
+Date: March 18, 2025
+Participants: Sarah (Account Exec), Dr. Chen (CIO at MedTech)
+Summary: New prospect from healthcare vertical. Dr. Chen needs HIPAA-compliant analytics for patient outcome data. Interested in full platform (Analytics Pro + Data Pipeline + Visualization). Timeline: Q3 implementation. Budget allocated: $400K. Key requirement: on-premise deployment option.
+Outcome: Technical architecture review scheduled. Largest potential deal in pipeline.

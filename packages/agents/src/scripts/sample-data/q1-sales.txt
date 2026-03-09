@@ -1,0 +1,26 @@
+Q1 2025 Sales Report — Acme Corp
+
+Executive Summary:
+Total Q1 revenue reached $4.2M, representing a 12% increase over Q1 2024. The Enterprise segment drove most of the growth, while SMB revenue remained flat.
+
+Monthly Breakdown:
+- January: $1.25M (below target of $1.4M due to seasonal slowdown)
+- February: $1.35M (met target; new product launch contributed $200K)
+- March: $1.60M (exceeded target of $1.5M; strong end-of-quarter push)
+
+Segment Performance:
+- Enterprise: $2.5M (+18% YoY) — 3 new Fortune 500 clients onboarded
+- Mid-Market: $1.1M (+8% YoY) — expansion deals accounted for 40% of segment revenue
+- SMB: $0.6M (-2% YoY) — churn rate increased to 5.2% from 4.1%
+
+Top Products:
+1. Analytics Platform Pro: $1.8M (43% of total revenue)
+2. Data Pipeline Suite: $1.2M (29%)
+3. Visualization Dashboard: $0.7M (17%)
+4. API Gateway: $0.5M (12%)
+
+Key Metrics:
+- Average deal size: $45K (up from $38K in Q1 2024)
+- Sales cycle: 42 days (down from 51 days)
+- Win rate: 34% (up from 28%)
+- Pipeline coverage: 3.2x (target: 3.0x)

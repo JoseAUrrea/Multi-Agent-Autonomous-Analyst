@@ -1,0 +1,40 @@
+Team Performance vs. KPIs — Q1 2025
+
+Sales Team (Target: $4.0M revenue)
+- Actual: $4.2M (105% of target)
+- Sarah (Enterprise): $1.8M / $1.5M target (120%) — Top performer
+- James (Mid-Market): $1.1M / $1.0M target (110%)
+- Mike (SMB): $0.6M / $0.8M target (75%) — Below target, high churn in book
+- Kevin (Enterprise): $0.7M / $0.7M target (100%)
+
+Customer Success Team (Target: NPS 45+, Churn < 4%)
+- NPS Score: 48 (exceeded target)
+- Overall churn: 4.3% (missed target)
+  - Enterprise churn: 1.2% (excellent)
+  - Mid-Market churn: 3.8% (acceptable)
+  - SMB churn: 5.2% (concerning — up from 4.1% in Q4 2024)
+- Avg. support ticket resolution: 4.2 hours (target: 6 hours)
+- Customer health score (avg): 78/100
+
+Engineering Team (Target: 95% sprint completion)
+- Sprint completion rate: 91% (missed target)
+- Bugs shipped to production: 12 (target: < 8)
+- Deployment frequency: 14 per month (target: 12)
+- Mean time to recovery: 22 minutes (target: 30 minutes)
+- Key deliveries:
+  - Analytics Platform v3.2 (real-time engine rewrite) — shipped Feb 15
+  - Shopify connector for Data Pipeline — shipped March 1
+  - SOC 2 Type II audit preparation — 80% complete
+
+Marketing Team (Target: 500 MQLs)
+- MQLs generated: 620 (124% of target)
+- SQL conversion rate: 22% (target: 20%)
+- Cost per MQL: $142 (target: $175) — under budget
+- Top channels:
+  - Content marketing: 280 MQLs (45%)
+  - Paid search: 180 MQLs (29%)
+  - Events/webinars: 110 MQLs (18%)
+  - Referrals: 50 MQLs (8%)
+
+Overall Assessment:
+Revenue targets exceeded. Engineering velocity needs improvement — sprint completion and bug count missed targets. SMB segment is the biggest concern: revenue below target and churn rising. Recommend focused retention program and pricing review for SMB tier.
